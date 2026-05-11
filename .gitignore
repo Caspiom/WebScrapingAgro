@@ -1,0 +1,15 @@
+# Credenciais
+.env
+
+# Dados gerados / output
+/transcricoes
+/videos_ead
+video_links.json
+
+# Arquivos de debug (screenshots e HTMLs temporários)
+debug_*.png
+debug_*.html
+ead_*.html
+
+# Claude Code
+.claude/
